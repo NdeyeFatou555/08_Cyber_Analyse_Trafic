@@ -1,0 +1,1 @@
+IOC basique; suites: corrélation IP/temps, score de risque.
